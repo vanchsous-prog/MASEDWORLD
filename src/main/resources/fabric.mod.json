@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "masedhelper",
+  "version": "${version}",
+  "name": "MasedWorld Helper",
+  "description": "Помощник модератора MasedWorld: круговое меню, наказания по правилам 6.x/7.x, автодетект нарушений в чате.",
+  "authors": ["MasedWorld staff"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.masedhelper.MasedHelper"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
